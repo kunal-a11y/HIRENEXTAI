@@ -1,3 +1,4 @@
+import { CopyrightYear } from "../components/CopyrightYear";
 import AlertsPanel from '../components/admin/AlertsPanel';
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
@@ -3710,7 +3711,7 @@ const AdminPanel = () => {
                       <p className="text-[#555555] text-[10px] mb-1">
                         Questions? Contact our support team: support@hirenextai.com | hirenextai.com
                       </p>
-                      <p className="text-[#555555] text-[10px] mb-1">© 2026 HirenextAI · All rights reserved</p>
+                      <p className="text-[#555555] text-[10px] mb-1">© <CopyrightYear /> HirenextAI · All rights reserved</p>
                     </div>
                   </div>
                 </div>

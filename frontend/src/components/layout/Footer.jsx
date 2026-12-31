@@ -1,3 +1,4 @@
+import { CopyrightYear } from "../CopyrightYear";
 import React from "react";
 import { CareerCTA } from "../marketing/Refinements";
 import { Link } from "react-router-dom";
@@ -172,7 +173,7 @@ export function Footer() {
 
         <div className="pt-4 border-t border-[#EAEAEA] flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center">
           <p className="text-[#888888] text-[12px] w-full sm:w-auto font-medium">
-            Copyright 2024–2026 HireNextAI. All rights reserved.
+            Copyright 2024–<CopyrightYear /> HireNextAI. All rights reserved.
           </p>
           <div className="flex items-center justify-center gap-2 text-[#888888] font-medium">
             <Link to="/privacy-policy" className="text-[#888888] text-[12px] hover:text-black transition-colors duration-300">Privacy</Link>
